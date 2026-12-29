@@ -1,5 +1,5 @@
 ---
-name: openclaw-infinite-conversation
+name: infinite-conversation-archive
 description: Review a long-lived OpenClaw transcript and plan an offline searchable archive without modifying the live session.
 ---
 
